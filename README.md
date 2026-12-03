@@ -3,20 +3,24 @@
   Design & layout licensed under CC BY 4.0 (see LICENSE).
   Reuse is welcome — please keep visible attribution to Ebenezer Tarubinga.
 
-  FACTS THAT AGE — verify before editing (last swept 2026-11-06):
-  · Paper statuses match ebstar.co/ai, psychofict.github.io and the CV. CW-BASS v2 is a
-    preprint (arXiv 2608.12773); PixCon reads "Under review". By the author's decision of
-    2026-11-04, neither paper names a target venue in this file (comments included) or in
-    a new commit message until he says so. FARCLUSS is the version of record:
-    Neural Networks vol. 205 (January 2027 issue), article 109494,
-    doi:10.1016/j.neunet.2026.109494, online 13 Aug 2026.
-  · Leaderboard ranks: Papers with Code SHUT DOWN 24 Jul 2025 and now redirects to
-    Hugging Face, so the CW-BASS #3 and FARCLUSS #2 ranks cannot be re-verified and are
-    written as "at release". Do not restate them as current. PixCon's #2 follows
-    ebstar.co/ai and the CV. CW-BASS v2's "2nd among DINOv2 methods" is checkable
-    against tab:landscape / tab:sota_cs in its own paper (behind UniMatch V2-B); the
-    paper deliberately claims no peak accuracy, so do not upgrade this to a SOTA claim.
-  · The result line under each paper card repeats the portfolio's; change both together.
+  FACTS THAT AGE: verify before editing (last swept 2026-12-03):
+  · Paper statuses match ebstar.co/ai, psychofict.github.io and the CV: five first-author
+    papers, three peer-reviewed (IEEE IJCNN 2025, Neural Networks, IAAI-27).
+  · IAAI-27 reads "accepted", never "published"; it is held with AAAI-27. No co-author
+    names, venue city, presentation date or figures beyond the title until the author
+    gives them. Its code runs on employer systems and stays private.
+  · Peer reviewer for CVPR and Neural Networks (Elsevier): no years until documented.
+  · CW-BASS v2 is a preprint (arXiv 2608.12773); PixCon reads "Under review" (arXiv
+    2607.03068). By the author's decision of 2026-11-04, neither paper names a target
+    venue in this file (comments included) or in a new commit message until he says so.
+    FARCLUSS is the version of record: Neural Networks vol. 205 (January 2027 issue),
+    article 109494, doi:10.1016/j.neunet.2026.109494, online 13 Aug 2026.
+  · Leaderboard ranks and journal tiers were taken off on 2026-12-03 so this file matches
+    the other surfaces; Papers with Code closed in July 2025, so the ranks cannot be
+    re-checked. Do not put them back.
+  · The line under each paper card repeats the portfolio's; change both together.
+    FARCLUSS, ResNet-101 with 1/8 of the labels: 78.2 Pascal VOC (paper Table 1) and
+    78.5 Cityscapes (Table 3).
   · Claude Code usage card — NEVER edit the numbers by hand; regenerate with
     scripts/refresh-stats.py (reads ~/.config/claude-token-tracker/history.db).
     The "at a glance" card is drawn by scripts/cards.py; edit GLANCE there.
@@ -27,13 +31,13 @@
 
 <!-- ====================== HEADER BANNER ====================== -->
 <a href="https://psychofict.github.io">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=190&section=header&text=Ebenezer%20Tarubinga&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Production%20LLM%20Systems%20%C2%B7%20Computer-Vision%20Research&descSize=17&descAlignY=57" alt="Ebenezer Tarubinga" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=190&section=header&text=Ebenezer%20Tarubinga&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Language-Model%20Tools%20%C2%B7%20Computer-Vision%20Research&descSize=17&descAlignY=57" alt="Ebenezer Tarubinga" />
 </a>
 
 <!-- ====================== TYPING SUBTITLE ====================== -->
 <p align="center">
   <a href="https://psychofict.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=6AA6FF&center=true&vCenter=true&width=760&lines=AI%2FML+Engineer+%40+Gractor;Founder+of+Ebenworks%2C+an+AI+product+company;Production+LLM+systems%3A+RAG+%C2%B7+agents+%C2%B7+evaluation;Four+first-author+papers+in+semi-supervised+segmentation" alt="AI/ML Engineer at Gractor · Founder of Ebenworks · Production LLM systems · Four first-author papers" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=6AA6FF&center=true&vCenter=true&width=760&lines=AI%2FML+engineer+at+Gractor+in+Seoul;Founder+of+Ebenworks%2C+an+AI+product+company;Five+first-author+papers%2C+three+peer-reviewed;Peer+reviewer+for+CVPR+and+Neural+Networks" alt="AI/ML engineer at Gractor in Seoul · Founder of Ebenworks, an AI product company · Five first-author papers, three peer-reviewed · Peer reviewer for CVPR and Neural Networks" />
   </a>
 </p>
 
@@ -57,73 +61,79 @@
 
 <!-- ====================== INTRO ====================== -->
 
-**I build AI systems that hold up in production** — the unglamorous part where a demo becomes something a city runs on. I'm an AI/ML engineer at [Gractor](https://www.gractor.com/), a smart-city AI company, working on retrieval, tool-calling agents, on-device vision and the evaluation harnesses that keep them honest. I also founded [Ebenworks](https://ebenworks.co), an AI product company, and designed, engineered and built every one of its products end to end.
+I’m Ebenezer Tarubinga, also known as Ebstar, an AI/ML engineer at [Gractor](https://www.gractor.com/) in Seoul. I build language-model tools, data-search applications and camera-based systems. I also founded [Ebenworks](https://ebenworks.co), an AI product company, and designed, engineered and built every one of its products end to end.
 
-During my **MSc in AI at Korea University's [Pattern Recognition & Machine Learning Lab](http://xai.korea.ac.kr/)** (advised by [Prof. Seong-Whan Lee](https://pure.korea.ac.kr/en/persons/seong-whan-lee), IEEE Fellow) I published two first-author papers on **semi-supervised semantic segmentation**. I have continued that line independently since then: **four papers** in all, the two newest on foundation-model backbones.
+My research covers labelling image regions with few examples and detecting unusual readings over time. I have **five first-author papers, three peer-reviewed**, including a study accepted at **IAAI-27** on why lasting water-meter faults can stop looking unusual. The image work began during my MSc in AI at Korea University’s [Pattern Recognition & Machine Learning Lab](http://xai.korea.ac.kr/), advised by [Prof. Seong-Whan Lee](https://pure.korea.ac.kr/en/persons/seong-whan-lee) (IEEE Fellow). I also review papers for **CVPR** and **Neural Networks**.
 
 <!-- ====================== AT A GLANCE (scripts/cards.py) ====================== -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=20261106" />
-    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=20261106" alt="At a glance: 4 first-author papers, 2 of them peer-reviewed, 1 Korean patent application filed, shipping software since 2019" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=20261203" />
+    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=20261203" alt="At a glance: 5 first-author papers, 3 of them peer-reviewed, 1 Korean patent application filed, shipping software since 2019" />
   </picture>
 </p>
 
 <!-- ====================== PUBLICATIONS ====================== -->
 ## &#128300; Research
 
-Four mechanisms for one problem: learning to label every pixel from a handful of examples, without letting the model's own mistakes compound.
+My five first-author papers study learning from few image labels and detecting unusual meter readings, with three peer-reviewed papers and two preprints.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<sub><b>IAAI-27</b> · Accepted</sub>
+<br/><b>Reference Contamination in Time-Series Anomaly Detection</b>: Lessons from a 28,700-Meter Water Utility Deployment
+<br/><sub>Ebenezer Tarubinga et al. · Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27</sub>
+<br/><sub>The paper comes from a system that ranks a water utility’s meters each night so inspectors know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the detector stops seeing it.</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://psychofict.github.io/CW-BASS-v2/"><img src="assets/papers/cw-bass-v2.gif" width="100%" alt="Animated CW-BASS v2 segmentation results" /></a>
-<br/><sub><b>PREPRINT</b> · 2026 · 2nd among DINOv2 methods&nbsp;‡</sub>
+<br/><sub><b>PREPRINT</b> · arXiv 2026</sub>
 <br/><b>CW-BASS&nbsp;v2</b>: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers
-<br/><sub>Held-out calibration and a reliability-gated selection rule. Picks correctly on all six DINOv2 teachers, blind · +1.5 mIoU on ADE20K</sub>
+<br/><sub>Uses a gate calibrated on held-out data to select reliable pixel labels from a large pretrained teacher, helping a model learn from guesses with few labelled images. Pascal VOC with 1/8 of the labels: 86.19 ± 1.82 mIoU (3 seeds) · ADE20K 50.58, 1.5 above the strict-threshold reproduction</sub>
 <br/><sub><a href="https://arxiv.org/abs/2608.12773">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS-v2">Code</a> · <a href="https://psychofict.github.io/CW-BASS-v2/">Project</a> · <a href="https://huggingface.co/psychofict">Models</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://psychofict.github.io/PixCon/"><img src="assets/papers/pixcon.gif" width="100%" alt="Animated PixCon segmentation results" /></a>
-<br/><sub><b>UNDER REVIEW</b> · 2026 · #2&nbsp;‡</sub>
+<br/><sub><b>UNDER REVIEW</b> · arXiv 2026</sub>
 <br/><b>PixCon</b>: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
-<br/><sub>A contamination-free pixel memory bank, backed by a supervised-InfoNCE gradient analysis. Beats a compute-matched UniMatch V2 on every Pascal-1/8 seed · 87.90 mIoU, three-seed mean</sub>
+<br/><sub>Uses trustworthy pixels as examples for grouping matching classes during training, helping label every pixel with few labelled images without adding work at prediction time. Pascal VOC with 1/8 of the labels: 87.90 mIoU (3-seed mean) against 87.01 for the matched reproduction</sub>
 <br/><sub><a href="https://arxiv.org/abs/2607.03068">arXiv</a> · <a href="https://github.com/psychofict/PixCon">Code</a> · <a href="https://psychofict.github.io/PixCon/">Project</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://psychofict.github.io/FARCLUSS/"><img src="assets/papers/farcluss.png" width="100%" alt="FARCLUSS method diagram" /></a>
-<br/><sub><b>NEURAL NETWORKS 205</b>&nbsp;* · Q1 · Top 10% IF · #2 at release&nbsp;‡</sub>
+<br/><sub><b>NEURAL NETWORKS 205</b> · 2027</sub>
 <br/><b>FARCLUSS</b>: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation
-<br/><sub>Fuzzy top-K pseudo-labels, entropy-based uncertainty weighting and adaptive class rebalancing. 78.8 / 78.2 mIoU on Cityscapes and Pascal VOC, ResNet-101</sub>
+<br/><sub>Labels pixels with few labelled images by retaining several likely labels, reducing uncertain pixels’ influence, rebalancing rare classes, and grouping same-class pixels to handle ambiguity and underrepresented categories. ResNet-101 with 1/8 of the labels: 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes</sub>
 <br/><sub><a href="https://doi.org/10.1016/j.neunet.2026.109494">Elsevier</a> · <a href="https://arxiv.org/abs/2506.11142">arXiv</a> · <a href="https://github.com/psychofict/FARCLUSS">Code</a> · <a href="https://psychofict.github.io/FARCLUSS/">Project</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://psychofict.github.io/CW-BASS/"><img src="assets/papers/cw-bass.gif" width="100%" alt="Animated CW-BASS segmentation results" /></a>
-<br/><sub><b>IEEE IJCNN 2025</b>&nbsp;† · CORE A · #3 at release&nbsp;‡</sub>
+<br/><sub><b>IEEE IJCNN</b> · 2025</sub>
 <br/><b>CW-BASS</b>: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation
-<br/><sub>Confidence-weighted pseudo-labels with boundary-aware regularization and dynamic thresholds. 77.15 mIoU on Pascal VOC 2012, ResNet-50 · 65.9 on Cityscapes from 100 labeled images</sub>
+<br/><sub>Labels every pixel using few labelled images, weighting guessed labels by confidence, adapting acceptance thresholds, and adding object boundary guidance to reduce learning from its own mistakes. 65.9 mIoU on Cityscapes with only 100 labelled images</sub>
 <br/><sub><a href="https://ieeexplore.ieee.org/document/11227871/">IEEE</a> · <a href="https://arxiv.org/abs/2502.15152">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS">Code</a> · <a href="https://psychofict.github.io/CW-BASS/">Project</a></sub>
 </td>
 </tr>
 </table>
 
-**Research areas:** `Semi-supervised learning` · `Semantic segmentation` · `Pseudo-labeling & consistency` · `Calibration & uncertainty` · `Contrastive representation learning` · `Long-tailed / class imbalance` · `Boundary-aware learning` · `Foundation models (DINOv2, ViT)` · `Selective prediction` · `Evaluation methodology`
+**Research topics:** `Semi-supervised semantic segmentation` · `Pseudo-label reliability` · `Uncertainty calibration` · `Contrastive learning` · `Dense prediction` · `Adaptive class rebalancing` · `Boundary supervision` · `Foundation models (DINOv2, ViT)` · `Time-series anomaly detection` · `Deployed AI systems`
 
-<sub>‡ Ranks are as at each paper's release, not live standings; Papers with Code closed in July 2025. CW-BASS v2's 2nd is among DINOv2-backbone methods, behind UniMatch V2-B. The first two papers ran on ResNet backbones; the newest two move the line onto DINOv2.</sub>
-<br/><sub>\* Neural Networks (Elsevier): Q1 and top 10% by impact factor (JCR), and the archival journal of the International, European and Japanese Neural Network Societies (INNS, ENNS, JNNS).</sub>
-<br/><sub>† IEEE IJCNN is run by INNS with the IEEE Computational Intelligence Society; CORE A (2020).</sub>
-<br/><sub><img src="https://img.shields.io/badge/iD-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID iD" align="top" /> The authoritative, always-current list is my ORCID record: [orcid.org/0009-0004-7340-1873](https://orcid.org/0009-0004-7340-1873)</sub>
+<sub>mIoU is the usual accuracy score for labelling every pixel in an image; higher is better.</sub>
+<br/><sub><img src="https://img.shields.io/badge/iD-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID iD" align="top" /> My ORCID record: [orcid.org/0009-0004-7340-1873](https://orcid.org/0009-0004-7340-1873)</sub>
 
 <!-- ====================== OPEN SOURCE ====================== -->
 ## &#128736;&#65039; Open Source
 
 **[hwpkit](https://github.com/psychofict/hwpkit)** · <sub>PYTHON · OLE/CFB · [ON PYPI](https://pypi.org/project/hwpkit/)</sub>
-<br>Read, fill and edit Korean HWP (Hancom Office) documents in Python: text extraction for LLM/RAG pipelines, programmatic form-filling, and a binary rewrite that doesn't corrupt the file.
+<br>Reads and edits Korean HWP/HWPX (Hancom Office) documents in pure Python: pulls out text for search, fills in forms, and rewrites files without breaking them.
 
 **[tzohar-engine](https://github.com/psychofict/tzohar-engine)** · <sub>TYPESCRIPT · NEXT.JS · APACHE-2.0</sub>
-<br>A framework for personal and academic websites: typed section blocks, ORCID and BibTeX ingestion, and a licence that leaves the owner holding their own copy.
+<br>A framework for personal and academic websites. It builds pages from typed sections, pulls in ORCID and BibTeX records, and its licence leaves the owner holding their own copy.
 
 **[claudehop](https://github.com/psychofict/claudehop)** · <sub>PYTHON · ONE FILE · NO DEPENDENCIES</sub>
 <br>Use several Claude Code accounts on one machine: move every terminal to another login in one keystroke, or run a different account in each terminal.
@@ -131,7 +141,7 @@ Four mechanisms for one problem: learning to label every pixel from a handful of
 **[Claude Usage Widget & Token Tracker](https://github.com/StaticB1/claude_ai_usage_widget)** · <sub>PYTHON · GTK · CLI</sub>
 <br>A live system-tray widget for Claude Code plan limits (5h/7d), plus local token and cost analytics per project, model and tool.
 
-The training code, configs and released checkpoints for all four papers are open too: [CW-BASS&nbsp;v2](https://github.com/psychofict/CW-BASS-v2) · [PixCon](https://github.com/psychofict/PixCon) · [FARCLUSS](https://github.com/psychofict/FARCLUSS) · [CW-BASS](https://github.com/psychofict/CW-BASS) · [Models on Hugging Face](https://huggingface.co/psychofict)
+The training code and released models for the four image-labelling papers are open too: [CW-BASS&nbsp;v2](https://github.com/psychofict/CW-BASS-v2) · [PixCon](https://github.com/psychofict/PixCon) · [FARCLUSS](https://github.com/psychofict/FARCLUSS) · [CW-BASS](https://github.com/psychofict/CW-BASS) · [Models on Hugging Face](https://huggingface.co/psychofict). The IAAI-27 work runs on employer systems, so its code stays private.
 
 <!-- ====================== CLAUDE CODE USAGE (scripts/refresh-stats.py) ====================== -->
 ## &#9889; Building with Claude Code
@@ -141,8 +151,8 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 <!-- CLAUDE-STATS:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-dark.svg?v=20261106" />
-    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-light.svg?v=20261106" alt="Claude Code usage from local telemetry, May 2026 to Nov 2026: 325.7B tokens processed, output tokens 1.0B, sessions 9,252, active days 156, primary model Opus 5.5" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-dark.svg?v=20261203" />
+    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-light.svg?v=20261203" alt="Claude Code usage from local telemetry, May 2026 to Dec 2026: 409.8B tokens processed, output tokens 1.4B, sessions 12,375, active days 183, primary model Opus 5.5" />
   </picture>
 </p>
 <!-- CLAUDE-STATS:END -->
@@ -293,23 +303,25 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 ## &#128188; Experience
 
 **AI/ML Engineer** · Gractor Co., Ltd. · <sub>SEPT 2025 – PRESENT · SEOUL</sub>
-<br>Production retrieval (RAG) and tool-calling agent systems for smart-city platforms, with guardrails at the tool boundary and evaluation harnesses that cover adversarial inputs. Computer-vision models for urban sensing, with on-device inference on municipal edge hardware.
+<br>Builds search over utility-operations records that answers with its sources, a read-only assistant for water-grid work that is tested against hostile inputs, automatic fallback across language-model providers, and camera-based object detection. Led the study behind a first-author paper accepted at IAAI-27.
 
 **Founder** · [Ebenworks](https://ebenworks.co) · <sub>2026 – PRESENT · SEOUL</sub>
 <br>An AI product company. I designed, engineered and built every Ebenworks product end to end, turning applied AI research into shipped software.
 
 **Research Engineer (MSc)** · [Korea University](http://xai.korea.ac.kr/), PRML Lab · <sub>AUG 2023 – FEB 2026 · SEOUL</sub>
-<br>Advised by Prof. Seong-Whan Lee (IEEE Fellow). Two first-author segmentation papers there (#3 and #2 on the Papers with Code leaderboards at release, 2025); about 10K lines of multi-GPU PyTorch training infrastructure; a Korean patent application filed (autonomous-driving perception).
+<br>Advised by Prof. Seong-Whan Lee (IEEE Fellow). Led first-author research on CW-BASS and FARCLUSS, which help models label image regions from a few examples without reinforcing their own wrong guesses. Co-inventor on a Korean patent application for real-time object detection.
 
 **AI Software Engineer** · GliT, EdTech · <sub>JAN 2019 – JAN 2021 · HYBRID</sub>
-<br>Delivered 10+ full-cycle product builds end to end, led the startup's technical direction, and ran STEM programmes with 10+ partner schools.
+<br>Built mobile and web learning products end to end that work offline, used by 500+ students across 80,000+ learning sessions.
 
-## &#127891; Education &amp; Recognition
+## &#127891; Education and service
+
+**Peer reviewer** · CVPR (IEEE/CVF Conference on Computer Vision and Pattern Recognition) · Neural Networks (Elsevier)
 
 **MSc in Artificial Intelligence** · Korea University · <sub>2023 – 2026 · GPA 3.78/4.0</sub>
 <br>Global Korea Scholarship (sole awardee from Zimbabwe, 2022) · BK21 Research Fellowship · Advisor: [Prof. Seong-Whan Lee](https://pure.korea.ac.kr/en/persons/seong-whan-lee)
 
-**GINCON Global Committee member** · <sub>APPOINTED 2025 · NATIONAL ASSEMBLY OF KOREA</sub>
+**GINCON Global Committee member** · <sub>NATIONAL ASSEMBLY OF KOREA, 2025</sub>
 
 <!-- ====================== FOOTER ====================== -->
 <br>

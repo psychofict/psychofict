@@ -92,12 +92,12 @@ def write(name: str, svgs: dict) -> None:
 # ---------------------------------------------------------------- at a glance
 
 GLANCE = [  # the same four figures as the portfolio's stat bar
-    ("4", ["first-author", "papers"]),
-    ("2", ["peer-reviewed", "papers"]),
+    ("5", ["first-author", "papers"]),
+    ("3", ["peer-reviewed", "papers"]),
     ("1", ["Korean patent", "filed"]),
     ("2019", ["shipping", "since"]),
 ]
-GLANCE_TITLE = ("At a glance: 4 first-author papers, 2 of them peer-reviewed, "
+GLANCE_TITLE = ("At a glance: 5 first-author papers, 3 of them peer-reviewed, "
                 "1 Korean patent application filed, shipping software since 2019")
 
 
