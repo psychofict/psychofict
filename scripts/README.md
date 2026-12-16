@@ -22,6 +22,20 @@ with type sized to stay legible at phone width.
 
 The paper thumbnails in `assets/papers/` are 400x250 crops of the ebstar.co images.
 
+## Logos
+
+```bash
+python3 scripts/logos.py   # assets/logos/*.png, 128 px, from the portfolio's pictures/logos/
+```
+
+Every project, role and venue logo in the README is a 128 px PNG drawn by `scripts/logos.py`
+from the portfolio checkout (`~/Downloads/psychofict.github.io/pictures/logos/`) and the
+portfolio generator's marks (`logos-src.json`, `aaai-mark.svg`). An app icon keeps its own
+tile with rounded corners; a plain symbol goes on a white rounded tile with a hairline border,
+so dark symbols still read on GitHub's dark theme. Add a project to the portfolio first, then
+to `LOGOS` in the script. The usage widget's icon is its repository's `assets/icon-256.png`;
+the script's docstring says where to put it before a run.
+
 ## Stats / streak cards
 
 The README embeds two self-hosted card services (Vercel account `psychofict`):
@@ -62,7 +76,9 @@ apart:
 gh api graphql -f query='{ user(login: "psychofict") { pinnedItems(first: 6, types: REPOSITORY) { nodes { ... on Repository { nameWithOwner } } } } }' --jq '[.data.user.pinnedItems.nodes[].nameWithOwner]'
 ```
 
-Intended order: PixCon, CW-BASS, FARCLUSS, hwpkit, claudehop, claude_ai_usage_widget.
+Intended order (Eben, 16 Dec 2026): CW-BASS, FARCLUSS, CW-BASS-v2, PixCon, hwpkit,
+StaticB1/claude_ai_usage_widget. The papers' code comes first, as on the portfolio; tillbench
+stays first among the README's tools but is off the pins (six slots, seven candidates).
 
 ## Facts that age
 

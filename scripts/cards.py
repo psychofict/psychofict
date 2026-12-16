@@ -91,19 +91,23 @@ def write(name: str, svgs: dict) -> None:
 
 # ---------------------------------------------------------------- at a glance
 
-GLANCE = [  # the same four figures as the portfolio's stat bar
-    ("5", ["first-author", "papers"]),
-    ("3", ["peer-reviewed", "papers"]),
-    ("1", ["Korean patent", "filed"]),
-    ("2019", ["shipping", "since"]),
+GLANCE = [  # the portfolio's six results, in its order (psychofict.github.io, "Results")
+    ("5", ["first-author papers,", "three peer-reviewed"]),
+    ("1,000+", ["Imali AI users", "(November 2026)"]),
+    ("Nightly", ["anomaly detection", "in production"]),
+    ("16", ["open-source", "repositories"]),
+    ("50,000+", ["PyPI downloads", "since June 2026"]),
+    ("2", ["reviewer for CVPR", "and Neural Networks"]),
 ]
-GLANCE_TITLE = ("At a glance: 5 first-author papers, 3 of them peer-reviewed, "
-                "1 Korean patent application filed, shipping software since 2019")
+GLANCE_TITLE = ("At a glance: 5 first-author papers, three peer-reviewed; 1,000+ Imali AI users "
+                "(November 2026); anomaly detection in production every night; 16 open-source "
+                "repositories; 50,000+ PyPI downloads since June 2026; peer reviewer for CVPR "
+                "and Neural Networks")
 
 
 def glance_cards() -> dict:
-    return {theme: _svg(640, 156, theme, GLANCE_TITLE,
-                        _cells(GLANCE, 0, 0, 160, 156, 4, theme, 52, 18))
+    return {theme: _svg(640, 264, theme, GLANCE_TITLE,
+                        _cells(GLANCE, 0, 0, 213, 132, 3, theme, 46, 18))
             for theme in THEMES}
 
 
