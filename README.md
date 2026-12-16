@@ -178,62 +178,62 @@ Training and evaluation code for the four segmentation papers, in PyTorch. The I
 
 <table>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><img src="assets/logos/tillbench.png" width="44" height="44" alt="tillbench logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><img src="assets/logos/tillbench.png" width="44" height="44" alt="tillbench logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><b>tillbench</b></a> · <sub>PYTHON · BENCHMARK</sub>
 <br/>A benchmark of 120 small-business bookkeeping tasks for AI systems, in four currencies, with messages in isiZulu, chiShona and Kiswahili.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/hwpkit"><img src="assets/logos/hwpkit.png" width="44" height="44" alt="hwpkit logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/hwpkit"><img src="assets/logos/hwpkit.png" width="44" height="44" alt="hwpkit logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/hwpkit"><b>hwpkit</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/hwpkit/">PYPI</a></sub>
 <br/>Reads, fills and edits Korean HWP and HWPX documents in pure Python, with no Hancom install and no Windows. <code>pip install hwpkit</code></td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><img src="assets/logos/claude-usage-widget.png" width="44" height="44" alt="Claude Usage Widget logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><img src="assets/logos/claude-usage-widget.png" width="44" height="44" alt="Claude Usage Widget logo" /></a></td>
 <td valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><b>Claude Usage Widget &amp; Token Tracker</b></a> · <sub>PYTHON · GTK · CLI</sub>
 <br/>A live system-tray widget for Claude Code plan limits (5h/7d), plus local token and cost analytics per project, model and tool.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/claudehop"><img src="assets/logos/claudehop.png" width="44" height="44" alt="claudehop logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/claudehop"><img src="assets/logos/claudehop.png" width="44" height="44" alt="claudehop logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/claudehop"><b>claudehop</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/claudehop-cli/">PYPI</a></sub>
 <br/>Runs several Claude Code accounts on one machine: one command moves every open terminal to another login, or gives one terminal its own account. <code>pip install claudehop-cli</code></td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/codexwatch"><img src="assets/logos/codexwatch.png" width="44" height="44" alt="codexwatch logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/codexwatch"><img src="assets/logos/codexwatch.png" width="44" height="44" alt="codexwatch logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/codexwatch"><b>codexwatch</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/codexwatch-cli/">PYPI</a></sub>
 <br/>Shows where OpenAI Codex tokens, cost and plan limits go, read only from the logs Codex already writes and counting each response once. <code>pip install codexwatch-cli</code></td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/codexhop"><img src="assets/logos/codexhop.png" width="44" height="44" alt="codexhop logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/codexhop"><img src="assets/logos/codexhop.png" width="44" height="44" alt="codexhop logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/codexhop"><b>codexhop</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/codexhop/">PYPI</a></sub>
 <br/>Runs several ChatGPT accounts with OpenAI Codex on one machine: one command switches the saved login, or each terminal runs its own account. <code>pip install codexhop</code></td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/tzohar-engine"><img src="assets/logos/tzohar-engine.png" width="44" height="44" alt="tzohar-engine logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/tzohar-engine"><img src="assets/logos/tzohar-engine.png" width="44" height="44" alt="tzohar-engine logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/tzohar-engine"><b>tzohar-engine</b></a> · <sub>TYPESCRIPT · NEXT.JS</sub>
 <br/>A Next.js framework for personal and academic websites built from typed section blocks, with ORCID and BibTeX support.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><img src="assets/logos/phila-connector.png" width="44" height="44" alt="phila-connector logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><img src="assets/logos/phila-connector.png" width="44" height="44" alt="phila-connector logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><b>phila-connector</b></a> · <sub>JAVASCRIPT · PYTHON · FHIR R4</sub>
 <br/>Maps health records to and from FHIR R4 and sends data values to DHIS2, in matching JavaScript and Python versions with no dependencies.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><img src="assets/logos/chingu-care-ai-fire-tv.png" width="44" height="44" alt="Chingu Care AI logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><img src="assets/logos/chingu-care-ai-fire-tv.png" width="44" height="44" alt="Chingu Care AI logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><b>chingu-care-ai-fire-tv</b></a> · <sub>TYPESCRIPT · PYTHON</sub>
 <br/>Turns an older parent’s TV into a care hub: a morning check-in, medicine reminders that pause the video, and family postcards.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><img src="assets/logos/imali-ai-feature-phone.png" width="44" height="44" alt="Imali AI logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><img src="assets/logos/imali-ai-feature-phone.png" width="44" height="44" alt="Imali AI logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><b>imali-ai-feature-phone</b></a> · <sub>TYPESCRIPT · USSD · SMS</sub>
 <br/>Keeps a shop’s books by USSD short code or plain SMS, for owners whose phones cannot run WhatsApp.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><img src="assets/logos/tv-care-kit.png" width="44" height="44" alt="React logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><img src="assets/logos/tv-care-kit.png" width="44" height="44" alt="React logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><b>tv-care-kit</b></a> · <sub>TYPESCRIPT · REACT NATIVE</sub>
 <br/>React Native TV components for older viewers: focus you can see from the sofa, a 10-foot type scale, and reminders that pause and resume playback.</td>
 </tr>
 <tr>
-<td width="56" valign="top"><a href="https://github.com/psychofict/onhours"><img src="assets/logos/onhours.png" width="44" height="44" alt="onhours logo" /></a></td>
+<td width="74" valign="top"><a href="https://github.com/psychofict/onhours"><img src="assets/logos/onhours.png" width="44" height="44" alt="onhours logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/onhours"><b>onhours</b></a> · <sub>JAVASCRIPT · OFFLINE</sub>
 <br/>Turns a power-cut notice into a plan for the day, and works offline.</td>
 </tr>
@@ -411,7 +411,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 
 <table>
 <tr>
-<td width="72" valign="top"><a href="https://ebenworks.co"><img src="assets/logos/ebenworks.png" width="56" height="56" alt="Ebenworks logo" /></a></td>
+<td width="86" valign="top"><a href="https://ebenworks.co"><img src="assets/logos/ebenworks.png" width="56" height="56" alt="Ebenworks logo" /></a></td>
 <td valign="top"><b>Founder and engineer</b> · <a href="https://ebenworks.co">Ebenworks</a> · <sub>2026 – NOW · SEOUL AND BULAWAYO</sub>
 <ul>
 <li>Founded the company and designed, engineered and shipped its products end to end: model choice and evaluation, backends, web, Android and iPhone apps, and the shared sign-in, billing and mail platform under them.</li>
@@ -424,7 +424,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 </td>
 </tr>
 <tr>
-<td width="72" valign="top"><a href="https://www.gractor.com/"><img src="assets/logos/gractor.png" width="56" height="56" alt="Gractor logo" /></a></td>
+<td width="86" valign="top"><a href="https://www.gractor.com/"><img src="assets/logos/gractor.png" width="56" height="56" alt="Gractor logo" /></a></td>
 <td valign="top"><b>AI/ML Engineer</b> · <a href="https://www.gractor.com/">Gractor</a> · <sub>SEP 2025 – NOW · SEOUL, KOREA</sub>
 <ul>
 <li>Built a nightly anomaly-detection service that ranks a utility’s whole smart-meter fleet by fault risk and sorts each case by type and urgency. The study behind it is a first-author paper accepted at IAAI-27.</li>
@@ -436,7 +436,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 </td>
 </tr>
 <tr>
-<td width="72" valign="top"><a href="http://xai.korea.ac.kr/"><img src="assets/logos/korea-university.png" width="56" height="56" alt="Korea University logo" /></a></td>
+<td width="86" valign="top"><a href="http://xai.korea.ac.kr/"><img src="assets/logos/korea-university.png" width="56" height="56" alt="Korea University logo" /></a></td>
 <td valign="top"><b>Research Engineer</b> · <a href="http://xai.korea.ac.kr/">Pattern Recognition &amp; Machine Learning Lab, Korea University</a> · <sub>AUG 2023 – AUG 2025 · SEOUL, KOREA</sub>
 <ul>
 <li>Led first-author MSc research on label-efficient semantic segmentation: CW-BASS (IEEE IJCNN 2025) and FARCLUSS (Neural Networks), which learn from a few labelled images without reinforcing their own wrong guesses.</li>
@@ -446,7 +446,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 </td>
 </tr>
 <tr>
-<td width="72" valign="top"><img src="assets/logos/glit.png" width="56" height="56" alt="GliT logo" /></td>
+<td width="86" valign="top"><img src="assets/logos/glit.png" width="56" height="56" alt="GliT logo" /></td>
 <td valign="top"><b>AI Software Engineer</b> · GliT · <sub>JAN 2019 – JAN 2021 · EDTECH, HYBRID</sub>
 <ul>
 <li>Built offline-first mobile and web learning products end to end, used by 500+ students across 80,000+ learning sessions.</li>
