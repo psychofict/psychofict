@@ -61,7 +61,7 @@
 
 <!-- ====================== INTRO ====================== -->
 
-I’m Ebenezer Tarubinga, also known as Ebstar, an AI/ML engineer at [Gractor](https://www.gractor.com/) in Seoul. I build language-model tools, data-search applications and camera-based systems. I also founded [Ebenworks](https://ebenworks.co), an AI product company, and designed, engineered and built every one of its products end to end.
+I’m Ebenezer Tarubinga, also known as Ebstar, an AI/ML engineer at [Gractor](https://www.gractor.com/) in Seoul. I build language-model tools, anomaly detection for sensor fleets and real-time platforms. I also founded [Ebenworks](https://ebenworks.co), an AI product company, and designed, engineered and built every one of its products end to end.
 
 My research covers labelling image regions with few examples and detecting unusual readings over time. I have **five first-author papers, three peer-reviewed**, including a study accepted at **IAAI-27** on why lasting water-meter faults can stop looking unusual. The image work began during my MSc in AI at Korea University’s [Pattern Recognition & Machine Learning Lab](http://xai.korea.ac.kr/), advised by [Prof. Seong-Whan Lee](https://pure.korea.ac.kr/en/persons/seong-whan-lee) (IEEE Fellow). I also review papers for **CVPR** and **Neural Networks**.
 
@@ -303,7 +303,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 ## &#128188; Experience
 
 **AI/ML Engineer** · Gractor Co., Ltd. · <sub>SEPT 2025 – PRESENT · SEOUL</sub>
-<br>Builds search over utility-operations records that answers with its sources, a read-only assistant for water-grid work that is tested against hostile inputs, automatic fallback across language-model providers, and camera-based object detection. Led the study behind a first-author paper accepted at IAAI-27.
+<br>Built a nightly anomaly-detection service for smart-meter fleets (the study behind a first-author paper accepted at IAAI-27), an operator dashboard with a read-only AI assistant and the framework that brings it to new domains over MCP, a real-time incident platform with a 3D digital twin for an international motorway field trial, and a validated event rule for structural-safety sensors.
 
 **Founder** · [Ebenworks](https://ebenworks.co) · <sub>2026 – PRESENT · SEOUL</sub>
 <br>An AI product company. I designed, engineered and built every Ebenworks product end to end, turning applied AI research into shipped software.
