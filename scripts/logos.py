@@ -54,7 +54,6 @@ LOGOS = {
     "ebenworks": ("ebenworks", "tile"),
     "gractor": ("gractor", "tile"),
     "korea-university": ("korea-university", "tile"),
-    "glit": ("glit", "tile"),
     # venues and the papers' code
     "ieee": ("mark:ieee", "tile"),
     "elsevier": (str(PORTFOLIO / "pictures/elsevier-mark.webp"), "tile"),

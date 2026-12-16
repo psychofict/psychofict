@@ -441,12 +441,6 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 - Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).
 - Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.
 
-### <img src="assets/logos/glit.png" width="32" height="32" alt="" align="top" /> AI Software Engineer · GliT
-<sub>JAN 2019 – JAN 2021 · EDTECH, HYBRID</sub>
-
-- Built offline-first mobile and web learning products end to end, used by 500+ students across 80,000+ learning sessions.
-- Delivered 10+ full product builds and STEM programmes in 10+ partner schools.
-
 ## &#127891; Education and service
 
 **Peer reviewer** · CVPR (IEEE/CVF Conference on Computer Vision and Pattern Recognition) · Neural Networks (Elsevier)
