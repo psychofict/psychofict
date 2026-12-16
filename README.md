@@ -18,7 +18,11 @@
   · Leaderboard ranks and journal tiers were taken off on 2026-12-03 so this file matches
     the other surfaces; Papers with Code closed in July 2025, so the ranks cannot be
     re-checked. Do not put them back.
-  · The line under each paper card repeats the portfolio's; change both together.
+  · Each paper's preview, caption, meta line and summary repeat the portfolio's research
+    section, in its order; change both together. The previews are drawn by
+    scripts/paper-strips.py from the portfolio's own figures.
+  · The Ebenworks role names no product (the author's decision, 2026-12-16): each line says
+    what was built or developed.
     FARCLUSS, ResNet-101 with 1/8 of the labels: 78.2 Pascal VOC (paper Table 1) and
     78.5 Cityscapes (Table 3).
   · 50,000+ PyPI downloads: four packages since June 2026, mirrors excluded (pypistats.org,
@@ -28,9 +32,11 @@
     widget joined on 2026-12-16: "claude usage is also mine").
   · The open-source order is the portfolio's: the papers' code first, then tillbench, then
     by impact. Logos are drawn by scripts/logos.py from the portfolio's logo files.
-  · Claude Code usage card — NEVER edit the numbers by hand; regenerate with
+  · Claude Code usage card: NEVER edit the numbers by hand; regenerate with
     scripts/refresh-stats.py (reads ~/.config/claude-token-tracker/history.db).
-    The "at a glance" card is drawn by scripts/cards.py; edit GLANCE there.
+    The "at a glance" card is drawn by scripts/cards.py; edit GLANCE there. Both cards, the
+    banner, the badges and the stats cards use the portfolio's colours (navy 0F1E8A, paper
+    ECEDEF, lime C4F23A; dark navy 081340).
   · Stats/streak cards are self-hosted (grs-iota.vercel.app / streak-kappa.vercel.app);
     their GitHub tokens died once already (2026-08). If a card shows "Something went
     wrong", check those Vercel projects' env tokens first.
@@ -38,13 +44,13 @@
 
 <!-- ====================== HEADER BANNER ====================== -->
 <a href="https://psychofict.github.io">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=190&section=header&text=Ebenezer%20Tarubinga&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2C%20Research%20and%20Software%20Engineer%20%C2%B7%20Models%20%C2%B7%20Systems%20%C2%B7%20Products&descSize=17&descAlignY=57" alt="Ebenezer Tarubinga" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1E8A,100:3A4682&height=190&section=header&text=Ebenezer%20Tarubinga&fontSize=44&fontColor=ECEDEF&animation=fadeIn&fontAlignY=36&desc=AI%2C%20Research%20and%20Software%20Engineer%20%C2%B7%20Models%20%C2%B7%20Systems%20%C2%B7%20Products&descSize=17&descAlignY=57" alt="Ebenezer Tarubinga" />
 </a>
 
 <!-- ====================== TYPING SUBTITLE ====================== -->
 <p align="center">
   <a href="https://psychofict.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=6AA6FF&center=true&vCenter=true&width=760&lines=I+train+models%2C+build+systems+and+ship+products;AI%2FML+engineer+at+Gractor+in+Seoul;Founder+of+Ebenworks%2C+an+AI+product+company;Five+first-author+papers%2C+three+peer-reviewed;50%2C000%2B+PyPI+downloads+across+four+packages;Peer+reviewer+for+CVPR+and+Neural+Networks" alt="I train models, build systems and ship products · AI/ML engineer at Gractor in Seoul · Founder of Ebenworks, an AI product company · Five first-author papers, three peer-reviewed · 50,000+ PyPI downloads across four packages · Peer reviewer for CVPR and Neural Networks" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=5A6BD8&center=true&vCenter=true&width=760&lines=I+train+models%2C+build+systems+and+ship+products;AI%2FML+engineer+at+Gractor+in+Seoul;Founder+of+Ebenworks%2C+an+AI+product+company;Five+first-author+papers%2C+three+peer-reviewed;50%2C000%2B+PyPI+downloads+across+four+packages;Peer+reviewer+for+CVPR+and+Neural+Networks" alt="I train models, build systems and ship products · AI/ML engineer at Gractor in Seoul · Founder of Ebenworks, an AI product company · Five first-author papers, three peer-reviewed · 50,000+ PyPI downloads across four packages · Peer reviewer for CVPR and Neural Networks" />
   </a>
 </p>
 
@@ -63,8 +69,17 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=psychofict&label=Profile%20views&color=6AA6FF&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/badge/Based%20in-Seoul,%20Korea-6AA6FF?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Seoul, Korea" />
+  <img src="https://komarev.com/ghpvc/?username=psychofict&label=Profile%20views&color=0F1E8A&style=flat-square" alt="profile views" />
+  <img src="https://img.shields.io/badge/Based%20in-Seoul,%20Korea-0F1E8A?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Seoul, Korea" />
+</p>
+
+<p align="center">
+  <a href="#research"><b>Research</b></a> ·
+  <a href="#open-source"><b>Open source</b></a> ·
+  <a href="#building-with-claude-code"><b>Claude Code</b></a> ·
+  <a href="#tech-stack"><b>Stack</b></a> ·
+  <a href="#experience"><b>Experience</b></a> ·
+  <a href="https://psychofict.github.io"><b>Portfolio</b></a>
 </p>
 
 <!-- ====================== INTRO ====================== -->
@@ -76,58 +91,71 @@ My research is **label-efficient semantic segmentation** and **anomaly detection
 <!-- ====================== AT A GLANCE (scripts/cards.py) ====================== -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=20261216" />
-    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=20261216" alt="At a glance: 5 first-author papers, three peer-reviewed; 1,000+ Imali AI users (November 2026); anomaly detection in production every night; 16 open-source repositories; 50,000+ PyPI downloads since June 2026; peer reviewer for CVPR and Neural Networks" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=e9656b55" />
+    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=e9656b55" alt="At a glance: 5 first-author papers, three peer-reviewed; 1,000+ Imali AI users (November 2026); anomaly detection in production every night; 16 open-source repositories; 50,000+ PyPI downloads since June 2026; peer reviewer for CVPR and Neural Networks" />
   </picture>
 </p>
 
 <!-- ====================== PUBLICATIONS ====================== -->
-## &#128300; Research
+## <a id="research"></a>&#128300; Research
 
-Five first-author papers on label-efficient semantic segmentation and anomaly detection in time series: three peer-reviewed and two preprints.
+Five first-author papers on label-efficient semantic segmentation and anomaly detection in time series: three peer-reviewed and two preprints. Every preview is the same figure as on the portfolio.
 
-<table>
-<tr>
-<td colspan="2" valign="top">
-<sub><img src="assets/logos/aaai.png" width="18" height="18" alt="" align="top" /> <b>IAAI-27</b> · Accepted</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/papers/iaai-dark.png" />
+  <img src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/papers/iaai-light.png" width="100%" alt="Schematic, not data. Left, readings: a meter’s readings step up when a fault starts and the reference drifts up to the faulty level. Right, detector: the anomaly score jumps at the fault, then falls back under the alert line while the fault is still there." />
+</picture>
+<sub><b>FIG. 04.01</b> · Schematic, not data: a lasting fault drifts into the meter’s reference, so the detector’s score fades back under the alert line</sub>
+
+<sub><img src="assets/logos/aaai.png" width="18" height="18" alt="" align="top" /> <b>IAAI-27</b> · Accepted · First author · industry research</sub>
 <br/><b>Reference Contamination in Time-Series Anomaly Detection</b>: Lessons from a 28,700-Meter Water Utility Deployment
 <br/><sub>Ebenezer Tarubinga et al. · Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27</sub>
-<br/><sub>The paper comes from a system that ranks a water utility’s meters each night so inspectors know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the detector stops seeing it.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://psychofict.github.io/CW-BASS-v2/"><img src="assets/papers/cw-bass-v2.gif" width="100%" alt="Animated CW-BASS v2 segmentation results" /></a>
-<br/><sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> <b>PREPRINT</b> · arXiv 2026</sub>
-<br/><b>CW-BASS&nbsp;v2</b>: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers
-<br/><sub>Uses a gate calibrated on held-out data to select reliable pixel labels from a large pretrained teacher, helping a model learn from guesses with few labelled images. Pascal VOC with 1/8 of the labels: 86.19 ± 1.82 mIoU (3 seeds) · ADE20K 50.58, 1.5 above the strict-threshold reproduction</sub>
-<br/><sub><a href="https://arxiv.org/abs/2608.12773">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS-v2">Code</a> · <a href="https://psychofict.github.io/CW-BASS-v2/">Project</a> · <a href="https://huggingface.co/psychofict">Models</a> · <a href="https://huggingface.co/spaces/hugging-apps/cwbass-v2-segmentation">Demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://psychofict.github.io/PixCon/"><img src="assets/papers/pixcon.gif" width="100%" alt="Animated PixCon segmentation results" /></a>
-<br/><sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> <b>UNDER REVIEW</b> · arXiv 2026</sub>
-<br/><b>PixCon</b>: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
-<br/><sub>Uses trustworthy pixels as examples for grouping matching classes during training, helping label every pixel with few labelled images without adding work at prediction time. Pascal VOC with 1/8 of the labels: 87.90 mIoU (3-seed mean) against 87.01 for the matched reproduction</sub>
-<br/><sub><a href="https://arxiv.org/abs/2607.03068">arXiv</a> · <a href="https://github.com/psychofict/PixCon">Code</a> · <a href="https://psychofict.github.io/PixCon/">Project</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://psychofict.github.io/FARCLUSS/"><img src="assets/papers/farcluss.png" width="100%" alt="FARCLUSS method diagram" /></a>
-<br/><sub><img src="assets/logos/elsevier.png" width="18" height="18" alt="" align="top" /> <b>NEURAL NETWORKS 205</b> · 2027</sub>
-<br/><b>FARCLUSS</b>: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation
-<br/><sub>Labels pixels with few labelled images by retaining several likely labels, reducing uncertain pixels’ influence, rebalancing rare classes, and grouping same-class pixels to handle ambiguity and underrepresented categories. ResNet-101 with 1/8 of the labels: 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes</sub>
-<br/><sub><a href="https://doi.org/10.1016/j.neunet.2026.109494">Elsevier</a> · <a href="https://arxiv.org/abs/2506.11142">arXiv</a> · <a href="https://github.com/psychofict/FARCLUSS">Code</a> · <a href="https://psychofict.github.io/FARCLUSS/">Project</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://psychofict.github.io/CW-BASS/"><img src="assets/papers/cw-bass.gif" width="100%" alt="Animated CW-BASS segmentation results" /></a>
-<br/><sub><img src="assets/logos/ieee.png" width="18" height="18" alt="" align="top" /> <b>IEEE IJCNN</b> · 2025</sub>
+<br/>From a deployed system that ranks a utility’s meters each night: a fault that lasts can become part of a meter’s own reference history, so the detector stops seeing it.
+<br/><sub>Built on employer systems: code stays private</sub>
+
+<br/>
+
+<a href="https://psychofict.github.io/CW-BASS/"><img src="assets/papers/cw-bass.jpg" width="100%" alt="A Cityscapes street scene: on the left the input photo, on the right CW-BASS’s label for each pixel" /></a>
+<sub><b>FIG. 04.02</b> · Cityscapes: the input photo and CW-BASS’s labels for each pixel</sub>
+
+<sub><img src="assets/logos/ieee.png" width="18" height="18" alt="" align="top" /> <b>IEEE IJCNN 2025</b> · Published · First author · MSc research</sub>
 <br/><b>CW-BASS</b>: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation
-<br/><sub>Labels every pixel using few labelled images, weighting guessed labels by confidence, adapting acceptance thresholds, and adding object boundary guidance to reduce learning from its own mistakes. 65.9 mIoU on Cityscapes with only 100 labelled images</sub>
-<br/><sub><a href="https://ieeexplore.ieee.org/document/11227871/">IEEE</a> · <a href="https://arxiv.org/abs/2502.15152">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS">Code</a> · <a href="https://psychofict.github.io/CW-BASS/">Project</a></sub>
-</td>
-</tr>
-</table>
+<br/><sub>Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee · IEEE International Joint Conference on Neural Networks (IJCNN 2025)</sub>
+<br/>Weights each guessed label by its confidence, adapts the acceptance threshold as training goes, and sharpens predictions at object edges. 65.9 mIoU on Cityscapes with 100 labelled images.
+<br/><sub><a href="https://doi.org/10.1109/IJCNN64981.2025.11227871">Paper</a> · <a href="https://arxiv.org/abs/2502.15152">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS">Code</a> · <a href="https://psychofict.github.io/CW-BASS/">Project</a></sub>
+
+<br/>
+
+<a href="https://psychofict.github.io/FARCLUSS/"><img src="assets/papers/farcluss.jpg" width="100%" alt="A Cityscapes street scene: on the left the input photo, on the right FARCLUSS’s label for each pixel" /></a>
+<sub><b>FIG. 04.03</b> · Cityscapes: the input photo and FARCLUSS’s labels for each pixel</sub>
+
+<sub><img src="assets/logos/elsevier.png" width="18" height="18" alt="" align="top" /> <b>NEURAL NETWORKS 205</b> · Published · First author · MSc research</sub>
+<br/><b>FARCLUSS</b>: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation
+<br/><sub>Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee · Neural Networks, vol. 205, article 109494 (Elsevier)</sub>
+<br/>Keeps the few likeliest labels for each uncertain pixel instead of discarding it, weights it by its uncertainty and rebalances toward rare classes. 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes with 1/8 of the labels.
+<br/><sub><a href="https://doi.org/10.1016/j.neunet.2026.109494">Paper</a> · <a href="https://arxiv.org/abs/2506.11142">arXiv</a> · <a href="https://github.com/psychofict/FARCLUSS">Code</a> · <a href="https://psychofict.github.io/FARCLUSS/">Project</a></sub>
+
+<br/>
+
+<a href="https://psychofict.github.io/CW-BASS-v2/"><img src="assets/papers/cw-bass-v2.jpg" width="100%" alt="A Cityscapes street scene: on the left the input photo, on the right CW-BASS v2’s label for each pixel" /></a>
+<sub><b>FIG. 04.04</b> · Cityscapes: the input photo and CW-BASS v2’s labels for each pixel</sub>
+
+<sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> <b>ARXIV 2026</b> · Preprint · First author · independent research</sub>
+<br/><b>CW-BASS&nbsp;v2</b>: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers
+<br/><sub>Ebenezer Tarubinga · arXiv:2608.12773 (2026)</sub>
+<br/>With a strong teacher like DINOv2, confidence saturates and strict filtering can hurt. A gate calibrated on held-out data decides when to filter. 86.19 ± 1.82 mIoU on Pascal VOC with 1/8 of the labels, over three seeds.
+<br/><sub><a href="https://arxiv.org/abs/2608.12773">arXiv</a> · <a href="https://github.com/psychofict/CW-BASS-v2">Code</a> · <a href="https://huggingface.co/psychofict">Models</a> · <a href="https://huggingface.co/spaces/hugging-apps/cwbass-v2-segmentation">Demo</a> · <a href="https://psychofict.github.io/CW-BASS-v2/">Project</a></sub>
+
+<br/>
+
+<a href="https://psychofict.github.io/PixCon/"><img src="assets/papers/pixcon.jpg" width="100%" alt="A Cityscapes street scene: on the left the input photo, on the right PixCon’s label for each pixel" /></a>
+<sub><b>FIG. 04.05</b> · Cityscapes: the input photo and PixCon’s labels for each pixel</sub>
+
+<sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> <b>ARXIV 2026</b> · Under review · First author · independent research</sub>
+<br/><b>PixCon</b>: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
+<br/><sub>Ebenezer Tarubinga · arXiv:2607.03068 (2026)</sub>
+<br/>Stores labelled pixel features only where the student already agrees with the true label, and trains on them with a contrastive loss that is dropped at inference. 87.90 mIoU on Pascal VOC with 1/8 of the labels, three-seed mean.
+<br/><sub><a href="https://arxiv.org/abs/2607.03068">arXiv</a> · <a href="https://github.com/psychofict/PixCon">Code</a> · <a href="https://psychofict.github.io/PixCon/">Project</a></sub>
 
 **Research topics:** `Semi-supervised semantic segmentation` · `Pseudo-label reliability` · `Uncertainty calibration` · `Contrastive learning` · `Dense prediction` · `Adaptive class rebalancing` · `Boundary supervision` · `Foundation models (DINOv2, ViT)` · `Time-series anomaly detection` · `Deployed AI systems`
 
@@ -135,126 +163,104 @@ Five first-author papers on label-efficient semantic segmentation and anomaly de
 <br/><sub><img src="https://img.shields.io/badge/iD-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID iD" align="top" /> My ORCID record: [orcid.org/0009-0004-7340-1873](https://orcid.org/0009-0004-7340-1873)</sub>
 
 <!-- ====================== OPEN SOURCE ====================== -->
-## &#128736;&#65039; Open Source
+## <a id="open-source"></a>&#128736;&#65039; Open Source
 
 The code behind the papers, a benchmark, tools other engineers install, and public builds from hackathons: **16 open-source repositories** and **more than 50,000 PyPI downloads** across four Python packages since June 2026 (pypistats.org, mirrors excluded).
 
 ### <img src="assets/logos/pytorch.png" width="26" height="26" alt="" align="top" /> Code for the papers
 
-Training and evaluation code for the four segmentation papers, in PyTorch. The IAAI-27 work runs on employer systems, so its code stays private.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub><img src="assets/logos/ieee.png" width="18" height="18" alt="" align="top" /> IEEE IJCNN 2025</sub>
-<br/><a href="https://github.com/psychofict/CW-BASS"><b>CW-BASS</b></a>
-<br/>Confidence-weighted pseudo-labels and boundary-aware learning.
-<br/><sub><a href="https://github.com/psychofict/CW-BASS">Code</a> · <a href="https://ieeexplore.ieee.org/document/11227871/">Paper</a> · <a href="https://psychofict.github.io/CW-BASS/">Project</a></sub>
-</td>
-<td width="50%" valign="top">
-<sub><img src="assets/logos/elsevier.png" width="18" height="18" alt="" align="top" /> Neural Networks, Elsevier</sub>
-<br/><a href="https://github.com/psychofict/FARCLUSS"><b>FARCLUSS</b></a>
-<br/>Fuzzy pseudo-labels, uncertainty weighting and rebalancing toward rare classes.
-<br/><sub><a href="https://github.com/psychofict/FARCLUSS">Code</a> · <a href="https://doi.org/10.1016/j.neunet.2026.109494">Paper</a> · <a href="https://psychofict.github.io/FARCLUSS/">Project</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> arXiv 2026</sub>
-<br/><a href="https://github.com/psychofict/CW-BASS-v2"><b>CW-BASS&nbsp;v2</b></a>
-<br/>A calibrated gate for a foundation-model teacher’s pseudo-labels, with models and a demo on Hugging Face.
-<br/><sub><a href="https://github.com/psychofict/CW-BASS-v2">Code</a> · <a href="https://arxiv.org/abs/2608.12773">Paper</a> · <a href="https://huggingface.co/psychofict">Models</a> · <a href="https://huggingface.co/spaces/hugging-apps/cwbass-v2-segmentation">Demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> arXiv 2026</sub>
-<br/><a href="https://github.com/psychofict/PixCon"><b>PixCon</b></a>
-<br/>Pixel contrastive learning on clean positives, with no cost at inference.
-<br/><sub><a href="https://github.com/psychofict/PixCon">Code</a> · <a href="https://arxiv.org/abs/2607.03068">Paper</a> · <a href="https://psychofict.github.io/PixCon/">Project</a></sub>
-</td>
-</tr>
-</table>
+Training and evaluation code for the four segmentation papers, in PyTorch: [**CW-BASS**](https://github.com/psychofict/CW-BASS) (IEEE IJCNN 2025) · [**FARCLUSS**](https://github.com/psychofict/FARCLUSS) (Neural Networks) · [**CW-BASS&nbsp;v2**](https://github.com/psychofict/CW-BASS-v2) (arXiv 2026, with [models](https://huggingface.co/psychofict) and a [demo](https://huggingface.co/spaces/hugging-apps/cwbass-v2-segmentation) on Hugging Face) · [**PixCon**](https://github.com/psychofict/PixCon) (arXiv 2026). The IAAI-27 work runs on employer systems, so its code stays private.
 
 ### Tools and libraries
 
 <table>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><img src="assets/logos/tillbench.png" width="44" height="44" alt="tillbench logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><img src="assets/logos/tillbench.png" width="36" height="36" alt="tillbench logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><b>tillbench</b></a> · <sub>PYTHON · BENCHMARK</sub>
 <br/>A benchmark of 120 small-business bookkeeping tasks for AI systems, in four currencies, with messages in isiZulu, chiShona and Kiswahili.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/hwpkit"><img src="assets/logos/hwpkit.png" width="44" height="44" alt="hwpkit logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/hwpkit"><img src="assets/logos/hwpkit.png" width="36" height="36" alt="hwpkit logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/hwpkit"><b>hwpkit</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/hwpkit/">PYPI</a></sub>
 <br/>Reads, fills and edits Korean HWP and HWPX documents in pure Python, with no Hancom install and no Windows. <code>pip install hwpkit</code></td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><img src="assets/logos/claude-usage-widget.png" width="44" height="44" alt="Claude Usage Widget logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><img src="assets/logos/claude-usage-widget.png" width="36" height="36" alt="Claude Usage Widget logo" /></a></td>
 <td valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><b>Claude Usage Widget &amp; Token Tracker</b></a> · <sub>PYTHON · GTK · CLI</sub>
 <br/>A live system-tray widget for Claude Code plan limits (5h/7d), plus local token and cost analytics per project, model and tool.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/claudehop"><img src="assets/logos/claudehop.png" width="44" height="44" alt="claudehop logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/claudehop"><img src="assets/logos/claudehop.png" width="36" height="36" alt="claudehop logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/claudehop"><b>claudehop</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/claudehop-cli/">PYPI</a></sub>
 <br/>Runs several Claude Code accounts on one machine: one command moves every open terminal to another login, or gives one terminal its own account. <code>pip install claudehop-cli</code></td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/codexwatch"><img src="assets/logos/codexwatch.png" width="44" height="44" alt="codexwatch logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/codexwatch"><img src="assets/logos/codexwatch.png" width="36" height="36" alt="codexwatch logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/codexwatch"><b>codexwatch</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/codexwatch-cli/">PYPI</a></sub>
 <br/>Shows where OpenAI Codex tokens, cost and plan limits go, read only from the logs Codex already writes and counting each response once. <code>pip install codexwatch-cli</code></td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/codexhop"><img src="assets/logos/codexhop.png" width="44" height="44" alt="codexhop logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/codexhop"><img src="assets/logos/codexhop.png" width="36" height="36" alt="codexhop logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/codexhop"><b>codexhop</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/codexhop/">PYPI</a></sub>
 <br/>Runs several ChatGPT accounts with OpenAI Codex on one machine: one command switches the saved login, or each terminal runs its own account. <code>pip install codexhop</code></td>
 </tr>
+</table>
+
+<details>
+<summary><b>Six more: a site framework, a health-data connector and public builds</b></summary>
+<br/>
+
+<table>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/tzohar-engine"><img src="assets/logos/tzohar-engine.png" width="44" height="44" alt="tzohar-engine logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/tzohar-engine"><img src="assets/logos/tzohar-engine.png" width="36" height="36" alt="tzohar-engine logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/tzohar-engine"><b>tzohar-engine</b></a> · <sub>TYPESCRIPT · NEXT.JS</sub>
 <br/>A Next.js framework for personal and academic websites built from typed section blocks, with ORCID and BibTeX support.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><img src="assets/logos/phila-connector.png" width="44" height="44" alt="phila-connector logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><img src="assets/logos/phila-connector.png" width="36" height="36" alt="phila-connector logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/phila-connector"><b>phila-connector</b></a> · <sub>JAVASCRIPT · PYTHON · FHIR R4</sub>
 <br/>Maps health records to and from FHIR R4 and sends data values to DHIS2, in matching JavaScript and Python versions with no dependencies.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><img src="assets/logos/chingu-care-ai-fire-tv.png" width="44" height="44" alt="Chingu Care AI logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><img src="assets/logos/chingu-care-ai-fire-tv.png" width="36" height="36" alt="Chingu Care AI logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/chingu-care-ai-fire-tv"><b>chingu-care-ai-fire-tv</b></a> · <sub>TYPESCRIPT · PYTHON</sub>
 <br/>Turns an older parent’s TV into a care hub: a morning check-in, medicine reminders that pause the video, and family postcards.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><img src="assets/logos/imali-ai-feature-phone.png" width="44" height="44" alt="Imali AI logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><img src="assets/logos/imali-ai-feature-phone.png" width="36" height="36" alt="Imali AI logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/imali-ai-feature-phone"><b>imali-ai-feature-phone</b></a> · <sub>TYPESCRIPT · USSD · SMS</sub>
 <br/>Keeps a shop’s books by USSD short code or plain SMS, for owners whose phones cannot run WhatsApp.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><img src="assets/logos/tv-care-kit.png" width="44" height="44" alt="React logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><img src="assets/logos/tv-care-kit.png" width="36" height="36" alt="React logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/tv-care-kit"><b>tv-care-kit</b></a> · <sub>TYPESCRIPT · REACT NATIVE</sub>
 <br/>React Native TV components for older viewers: focus you can see from the sofa, a 10-foot type scale, and reminders that pause and resume playback.</td>
 </tr>
 <tr>
-<td width="74" valign="top"><a href="https://github.com/psychofict/onhours"><img src="assets/logos/onhours.png" width="44" height="44" alt="onhours logo" /></a></td>
+<td width="62" valign="top"><a href="https://github.com/psychofict/onhours"><img src="assets/logos/onhours.png" width="36" height="36" alt="onhours logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/onhours"><b>onhours</b></a> · <sub>JAVASCRIPT · OFFLINE</sub>
 <br/>Turns a power-cut notice into a plan for the day, and works offline.</td>
 </tr>
 </table>
 
+</details>
+
 <!-- ====================== CLAUDE CODE USAGE (scripts/refresh-stats.py) ====================== -->
-## &#9889; Building with Claude Code
+## <a id="building-with-claude-code"></a>&#9889; Building with Claude Code
 
 I build with agentic coding daily. The figures come from my local Claude Code telemetry; background sessions of a memory plugin are left out.
 
 <!-- CLAUDE-STATS:START -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-dark.svg?v=20261216" />
-    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-light.svg?v=20261216" alt="Claude Code usage from local telemetry, May 2026 to Dec 2026: 434.7B tokens processed, output tokens 1.5B, sessions 12,725, active days 194, primary model Opus 5.5" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-dark.svg?v=7f3499f0" />
+    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/claude-usage-light.svg?v=7f3499f0" alt="Claude Code usage from local telemetry, May 2026 to Dec 2026: 434.8B tokens processed, output tokens 1.5B, sessions 12,726, active days 194, primary model Opus 5.5" />
   </picture>
 </p>
 <!-- CLAUDE-STATS:END -->
 
 <!-- ====================== TECH STACK ====================== -->
-## &#129504; Tech Stack
+## <a id="tech-stack"></a>&#129504; Tech Stack
 
 <p align="center">
   <picture>
@@ -270,11 +276,11 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 **AI / LLM Systems**
 
 <p>
-  <img src="https://img.shields.io/badge/RAG_(hybrid_retrieval)-6AA6FF?style=flat-square" alt="RAG (hybrid retrieval)" />
-  <img src="https://img.shields.io/badge/Agents_%26_Tool_Calling-6AA6FF?style=flat-square" alt="Agents and tool calling" />
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-6AA6FF?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Evaluation_Harnesses-6AA6FF?style=flat-square" alt="Evaluation harnesses" />
-  <img src="https://img.shields.io/badge/Guardrails-6AA6FF?style=flat-square" alt="Guardrails" />
+  <img src="https://img.shields.io/badge/RAG_(hybrid_retrieval)-0F1E8A?style=flat-square" alt="RAG (hybrid retrieval)" />
+  <img src="https://img.shields.io/badge/Agents_%26_Tool_Calling-0F1E8A?style=flat-square" alt="Agents and tool calling" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-0F1E8A?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Evaluation_Harnesses-0F1E8A?style=flat-square" alt="Evaluation harnesses" />
+  <img src="https://img.shields.io/badge/Guardrails-0F1E8A?style=flat-square" alt="Guardrails" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
@@ -297,7 +303,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
   <img src="https://img.shields.io/badge/YOLOv5-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLOv5" />
   <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" />
   <img src="https://img.shields.io/badge/DINOv2-0467DF?style=flat-square&logo=meta&logoColor=white" alt="DINOv2" />
-  <img src="https://img.shields.io/badge/DeepLabV3%2B-6AA6FF?style=flat-square" alt="DeepLabV3+" />
+  <img src="https://img.shields.io/badge/DeepLabV3%2B-0F1E8A?style=flat-square" alt="DeepLabV3+" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
   <img src="https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black" alt="Weights and Biases" />
 </p>
@@ -311,7 +317,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Knowledge_Graphs-6AA6FF?style=flat-square" alt="Knowledge graphs" />
+  <img src="https://img.shields.io/badge/Knowledge_Graphs-0F1E8A?style=flat-square" alt="Knowledge graphs" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/PostGIS-008BB9?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -319,7 +325,7 @@ I build with agentic coding daily. The figures come from my local Claude Code te
   <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/FHIR_R4-E8532E?style=flat-square" alt="FHIR R4" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-6AA6FF?style=flat-square" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-0F1E8A?style=flat-square" alt="OAuth 2.0" />
 </p>
 
 **Frontend**
@@ -381,19 +387,19 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://grs-iota.vercel.app/api?username=psychofict&show_icons=true&count_private=true&include_all_commits=true&hide=contribs&hide_border=true&theme=tokyonight&title_color=6AA6FF&icon_color=6AA6FF&text_color=c9d1d9&bg_color=0d1117&cb=2" />
-    <img height="165" src="https://grs-iota.vercel.app/api?username=psychofict&show_icons=true&count_private=true&include_all_commits=true&hide=contribs&hide_border=true&title_color=1F6FEB&icon_color=1F6FEB&cb=2" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://grs-iota.vercel.app/api?username=psychofict&show_icons=true&count_private=true&include_all_commits=true&hide=contribs&hide_border=true&title_color=E8EBF7&icon_color=C4F23A&text_color=BAC1DF&bg_color=081340&cb=4" />
+    <img height="165" src="https://grs-iota.vercel.app/api?username=psychofict&show_icons=true&count_private=true&include_all_commits=true&hide=contribs&hide_border=true&title_color=0F1E8A&icon_color=0F1E8A&text_color=3A4682&bg_color=ECEDEF&cb=4" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://grs-iota.vercel.app/api/top-langs/?username=psychofict&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=6AA6FF&text_color=c9d1d9&bg_color=0d1117&cb=2" />
-    <img height="165" src="https://grs-iota.vercel.app/api/top-langs/?username=psychofict&layout=compact&langs_count=8&hide_border=true&title_color=1F6FEB&cb=2" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://grs-iota.vercel.app/api/top-langs/?username=psychofict&layout=compact&langs_count=8&hide_border=true&title_color=E8EBF7&text_color=BAC1DF&bg_color=081340&cb=4" />
+    <img height="165" src="https://grs-iota.vercel.app/api/top-langs/?username=psychofict&layout=compact&langs_count=8&hide_border=true&title_color=0F1E8A&text_color=3A4682&bg_color=ECEDEF&cb=4" alt="Top languages" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-kappa.vercel.app?user=psychofict&theme=tokyonight&hide_border=true&background=0D1117&ring=6AA6FF&fire=6AA6FF&currStreakLabel=6AA6FF&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=0D1117&cb=3" />
-    <img src="https://streak-kappa.vercel.app?user=psychofict&hide_border=true&ring=1F6FEB&fire=1F6FEB&currStreakLabel=1F6FEB&cb=3" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-kappa.vercel.app?user=psychofict&hide_border=true&background=081340&ring=C4F23A&fire=C4F23A&currStreakNum=E8EBF7&currStreakLabel=C4F23A&sideNums=E8EBF7&sideLabels=BAC1DF&dates=939CC6&stroke=E8EBF7&cb=4" />
+    <img src="https://streak-kappa.vercel.app?user=psychofict&hide_border=true&background=ECEDEF&ring=0F1E8A&fire=0F1E8A&currStreakNum=0F1E8A&currStreakLabel=0F1E8A&sideNums=0F1E8A&sideLabels=3A4682&dates=56608F&stroke=0F1E8A&cb=4" alt="GitHub streak" />
   </picture>
 </p>
 
@@ -407,54 +413,39 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 </p>
 
 <!-- ====================== EXPERIENCE ====================== -->
-## &#128188; Experience
+## <a id="experience"></a>&#128188; Experience
 
-<table>
-<tr>
-<td width="86" valign="top"><a href="https://ebenworks.co"><img src="assets/logos/ebenworks.png" width="56" height="56" alt="Ebenworks logo" /></a></td>
-<td valign="top"><b>Founder and engineer</b> · <a href="https://ebenworks.co">Ebenworks</a> · <sub>2026 – NOW · SEOUL AND BULAWAYO</sub>
-<ul>
-<li>Founded the company and designed, engineered and shipped its products end to end: model choice and evaluation, backends, web, Android and iPhone apps, and the shared sign-in, billing and mail platform under them.</li>
-<li><b>Imali AI:</b> built a tool-calling WhatsApp agent that keeps a shop’s sales, stock and books on a double-entry ledger, with deterministic checks before anything is saved. 1,000+ users (November 2026).</li>
-<li><b>Chingu Care AI:</b> built real-time voice calls with older parents in Korean and English, and trained an emergency classifier that reads every sentence and keeps working when every model provider is down.</li>
-<li><b>Njere Engine:</b> built one model API for every product, with failover across providers, privacy rules in code and a live-traffic comparison before a new model takes over.</li>
-<li><b>Phila Health Ecosystem:</b> built offline-first health software with on-device encryption, a shared FHIR R4 mapping and DHIS2 reporting, from community health workers to hospitals.</li>
-<li><b>BidWright Tender AI:</b> built document AI that lists every requirement in a tender with its page, drafts the response and traces each claim to the supplier’s own evidence.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="86" valign="top"><a href="https://www.gractor.com/"><img src="assets/logos/gractor.png" width="56" height="56" alt="Gractor logo" /></a></td>
-<td valign="top"><b>AI/ML Engineer</b> · <a href="https://www.gractor.com/">Gractor</a> · <sub>SEP 2025 – NOW · SEOUL, KOREA</sub>
-<ul>
-<li>Built a nightly anomaly-detection service that ranks a utility’s whole smart-meter fleet by fault risk and sorts each case by type and urgency. The study behind it is a first-author paper accepted at IAAI-27.</li>
-<li>Compared recurrent autoencoders, per-meter forecasters, a time-series foundation model and gradient boosting on one protocol, and set up monthly retraining that promotes a model only after a head-to-head win.</li>
-<li>Built an operator dashboard with a read-only, bilingual AI assistant over live utility data, then generalised it into a framework for new domains that outside AI agents can use over MCP.</li>
-<li>Built a real-time incident platform with a 3D digital twin (Three.js, PostGIS) for an international motorway field trial, with MQTT intake, alerts and DATEX II feeds.</li>
-<li>Derived and validated an event rule for structural-tilt sensors by replaying every sensor’s full history.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="86" valign="top"><a href="http://xai.korea.ac.kr/"><img src="assets/logos/korea-university.png" width="56" height="56" alt="Korea University logo" /></a></td>
-<td valign="top"><b>Research Engineer</b> · <a href="http://xai.korea.ac.kr/">Pattern Recognition &amp; Machine Learning Lab, Korea University</a> · <sub>AUG 2023 – AUG 2025 · SEOUL, KOREA</sub>
-<ul>
-<li>Led first-author MSc research on label-efficient semantic segmentation: CW-BASS (IEEE IJCNN 2025) and FARCLUSS (Neural Networks), which learn from a few labelled images without reinforcing their own wrong guesses.</li>
-<li>Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).</li>
-<li>Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td width="86" valign="top"><img src="assets/logos/glit.png" width="56" height="56" alt="GliT logo" /></td>
-<td valign="top"><b>AI Software Engineer</b> · GliT · <sub>JAN 2019 – JAN 2021 · EDTECH, HYBRID</sub>
-<ul>
-<li>Built offline-first mobile and web learning products end to end, used by 500+ students across 80,000+ learning sessions.</li>
-<li>Delivered 10+ full product builds and STEM programmes in 10+ partner schools.</li>
-</ul>
-</td>
-</tr>
-</table>
+### <img src="assets/logos/ebenworks.png" width="32" height="32" alt="" align="top" /> Founder and engineer · [Ebenworks](https://ebenworks.co)
+<sub>2026 – NOW · SEOUL AND BULAWAYO</sub>
+
+- Founded the company and designed, engineered and shipped its products end to end: model choice and evaluation, backends, web, Android and iPhone apps, and the shared sign-in, billing and mail platform under them.
+- Built a tool-calling WhatsApp agent that keeps a shop’s sales, stock and books on a double-entry ledger, with deterministic checks before anything is saved. 1,000+ users (November 2026).
+- Built real-time voice calls with older parents in Korean and English, and trained an emergency classifier that reads every sentence and keeps working when every model provider is down.
+- Built one model API for every product, with failover across providers, privacy rules in code and a live-traffic comparison before a new model takes over.
+- Developed offline-first health software with on-device encryption, a shared FHIR R4 mapping and DHIS2 reporting, from community health workers to hospitals.
+- Developed document AI that lists every requirement in a tender with its page, drafts the response and traces each claim to the supplier’s own evidence.
+
+### <img src="assets/logos/gractor.png" width="32" height="32" alt="" align="top" /> AI/ML Engineer · [Gractor](https://www.gractor.com/)
+<sub>SEP 2025 – NOW · SEOUL, KOREA</sub>
+
+- Built a nightly anomaly-detection service that ranks a utility’s whole smart-meter fleet by fault risk and sorts each case by type and urgency. The study behind it is a first-author paper accepted at IAAI-27.
+- Compared recurrent autoencoders, per-meter forecasters, a time-series foundation model and gradient boosting on one protocol, and set up monthly retraining that promotes a model only after a head-to-head win.
+- Built an operator dashboard with a read-only, bilingual AI assistant over live utility data, then generalised it into a framework for new domains that outside AI agents can use over MCP.
+- Built a real-time incident platform with a 3D digital twin (Three.js, PostGIS) for an international motorway field trial, with MQTT intake, alerts and DATEX II feeds.
+- Derived and validated an event rule for structural-tilt sensors by replaying every sensor’s full history.
+
+### <img src="assets/logos/korea-university.png" width="32" height="32" alt="" align="top" /> Research Engineer · [Pattern Recognition &amp; Machine Learning Lab, Korea University](http://xai.korea.ac.kr/)
+<sub>AUG 2023 – AUG 2025 · SEOUL, KOREA</sub>
+
+- Led first-author MSc research on label-efficient semantic segmentation: CW-BASS (IEEE IJCNN 2025) and FARCLUSS (Neural Networks), which learn from a few labelled images without reinforcing their own wrong guesses.
+- Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).
+- Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.
+
+### <img src="assets/logos/glit.png" width="32" height="32" alt="" align="top" /> AI Software Engineer · GliT
+<sub>JAN 2019 – JAN 2021 · EDTECH, HYBRID</sub>
+
+- Built offline-first mobile and web learning products end to end, used by 500+ students across 80,000+ learning sessions.
+- Delivered 10+ full product builds and STEM programmes in 10+ partner schools.
 
 ## &#127891; Education and service
 
@@ -472,8 +463,8 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 </p>
 
 <p align="center">
-  <a href="https://github.com/psychofict"><img src="https://img.shields.io/badge/Design_%C2%A9_Ebenezer_Tarubinga-CC_BY_4.0-6AA6FF?style=flat-square" alt="Design licensed CC BY 4.0" /></a>
+  <a href="https://github.com/psychofict"><img src="https://img.shields.io/badge/Design_%C2%A9_Ebenezer_Tarubinga-CC_BY_4.0-0F1E8A?style=flat-square" alt="Design licensed CC BY 4.0" /></a>
 </p>
 <p align="center"><sub>Like this profile? Reuse the design with attribution to <a href="https://github.com/psychofict">Ebenezer Tarubinga</a>. See <a href="./LICENSE">LICENSE</a>.</sub></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=100&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3A4682,100:0F1E8A&height=100&section=footer" alt="footer" />

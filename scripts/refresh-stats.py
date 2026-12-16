@@ -10,6 +10,7 @@ Run from anywhere: python3 scripts/refresh-stats.py
 """
 
 import datetime as dt
+import hashlib
 import pathlib
 import re
 import sqlite3
@@ -87,7 +88,9 @@ def main() -> None:
     cards.write("claude-usage", svgs)
     alt = unescape(re.search(r"<title>(.*?)</title>", svgs["light"]).group(1))
 
-    block = f"{START}\n{picture('claude-usage', today.strftime('%Y%m%d'), alt)}\n{END}"
+    # The version follows the drawing, so GitHub's image cache drops an old card the same day.
+    version = hashlib.sha1((svgs["light"] + svgs["dark"]).encode()).hexdigest()[:8]
+    block = f"{START}\n{picture('claude-usage', version, alt)}\n{END}"
     text = README.read_text(encoding="utf-8")
     if START not in text or END not in text:
         sys.exit("CLAUDE-STATS markers not found in README.md")
