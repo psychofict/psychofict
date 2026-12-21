@@ -27,8 +27,7 @@
     78.5 Cityscapes (Table 3).
   · 50,000+ PyPI downloads: four packages since June 2026, mirrors excluded (pypistats.org,
     checked 2026-12-16: hwpkit 51,953, claudehop 2,396, codexwatch 937, codexhop 615).
-    1,000+ Imali AI users: 1,238 on 25 Nov 2026 (Ebenworks ledger row 11.18); keep
-    "(November 2026)" with it. 16 open-source repositories is the portfolio's count (the usage
+    TillBench has 70 public and 50 private tasks. 16 open-source repositories is the portfolio's count (the usage
     widget joined on 2026-12-16: "claude usage is also mine").
   · The open-source order is the portfolio's: the papers' code first, then tillbench, then
     by impact. Logos are drawn by scripts/logos.py from the portfolio's logo files.
@@ -88,11 +87,13 @@ I’m Ebenezer Tarubinga, also known as Ebstar, an AI, research and software eng
 
 My research is **label-efficient semantic segmentation** and **anomaly detection in time series**. I have **five first-author papers, three peer-reviewed** (IEEE IJCNN 2025, Neural Networks and IAAI-27), and I review papers for **CVPR** and **Neural Networks**. The segmentation work began during my MSc in AI at Korea University’s [Pattern Recognition & Machine Learning Lab](http://xai.korea.ac.kr/), advised by [Prof. Seong-Whan Lee](https://pure.korea.ac.kr/en/persons/seong-whan-lee) (IEEE Fellow).
 
+[Machine learning CV](https://psychofict.github.io/data/ebstar_cv.pdf) · [Research CV](https://psychofict.github.io/data/ebstar_cv_research.pdf) · [Software CV](https://psychofict.github.io/data/ebstar_cv_software.pdf) · [Founding engineer CV](https://psychofict.github.io/data/ebstar_cv_founding.pdf)
+
 <!-- ====================== AT A GLANCE (scripts/cards.py) ====================== -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=e9656b55" />
-    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=e9656b55" alt="At a glance: 5 first-author papers, three peer-reviewed; 1,000+ Imali AI users (November 2026); anomaly detection in production every night; 16 open-source repositories; 50,000+ PyPI downloads since June 2026; peer reviewer for CVPR and Neural Networks" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-dark.svg?v=5fa4fa9e" />
+    <img width="640" src="https://raw.githubusercontent.com/psychofict/psychofict/main/assets/glance-light.svg?v=74c0d4c0" alt="At a glance: 5 first-author papers, three peer-reviewed; 120 TillBench tasks (70 public and 50 private); anomaly detection in production every night; 16 open-source repositories; 50,000+ PyPI downloads across four packages from June to December 2026; peer reviewer for CVPR and Neural Networks" />
   </picture>
 </p>
 
@@ -110,8 +111,8 @@ Five first-author papers on label-efficient semantic segmentation and anomaly de
 <sub><img src="assets/logos/aaai.png" width="18" height="18" alt="" align="top" /> <b>IAAI-27</b> · Accepted · First author · industry research</sub>
 <br/><b>Reference Contamination in Time-Series Anomaly Detection</b>: Lessons from a 28,700-Meter Water Utility Deployment
 <br/><sub>Ebenezer Tarubinga et al. · Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27</sub>
-<br/>From a deployed system that ranks a utility’s meters each night: a fault that lasts can become part of a meter’s own reference history, so the detector stops seeing it.
-<br/><sub>Built on employer systems: code stays private</sub>
+<br/>I used controlled fault injection to test for new and persistent faults separately. Once faulty readings become part of a meter’s reference history, the detector can stop flagging an ongoing fault.
+<br/><sub><a href="https://arxiv.org/abs/2612.16283">Read the paper on arXiv</a> · Employer code is private</sub>
 
 <br/>
 
@@ -154,7 +155,7 @@ Five first-author papers on label-efficient semantic segmentation and anomaly de
 <sub><img src="assets/logos/arxiv.png" width="18" height="18" alt="" align="top" /> <b>ARXIV 2026</b> · Under review · First author · independent research</sub>
 <br/><b>PixCon</b>: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
 <br/><sub>Ebenezer Tarubinga · arXiv:2607.03068 (2026)</sub>
-<br/>Stores labelled pixel features only where the student already agrees with the true label, and trains on them with a contrastive loss that is dropped at inference. 87.90 mIoU on Pascal VOC with 1/8 of the labels, three-seed mean.
+<br/>Stores labelled pixel features only where the student already agrees with the true label, and trains on them with a contrastive loss that is dropped at inference. On one fixed Pascal VOC split with 183 labelled images, PixCon reached 87.90 ± 0.27 validation mIoU against 87.01 ± 0.73 for my matched UniMatch V2 reproduction (mean ± SD, three paired seeds).
 <br/><sub><a href="https://arxiv.org/abs/2607.03068">arXiv</a> · <a href="https://github.com/psychofict/PixCon">Code</a> · <a href="https://psychofict.github.io/PixCon/">Project</a></sub>
 
 **Research topics:** `Semi-supervised semantic segmentation` · `Pseudo-label reliability` · `Uncertainty calibration` · `Contrastive learning` · `Dense prediction` · `Adaptive class rebalancing` · `Boundary supervision` · `Foundation models (DINOv2, ViT)` · `Time-series anomaly detection` · `Deployed AI systems`
@@ -177,12 +178,12 @@ Training and evaluation code for the four segmentation papers, in PyTorch: [**CW
 <tr>
 <td width="62" valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><img src="assets/logos/tillbench.png" width="36" height="36" alt="tillbench logo" /></a></td>
 <td valign="top"><a href="https://github.com/ebenworks-systems/tillbench"><b>tillbench</b></a> · <sub>PYTHON · BENCHMARK</sub>
-<br/>A benchmark of 120 small-business bookkeeping tasks for AI systems, in four currencies, with messages in isiZulu, chiShona and Kiswahili.</td>
+<br/>I developed TillBench at Ebenworks, which also makes Imali AI, one of the systems tested. The benchmark combines deterministic checks with blind model grading. Each of the 70 public tasks runs once and each of the 50 private tasks runs three times.</td>
 </tr>
 <tr>
 <td width="62" valign="top"><a href="https://github.com/psychofict/hwpkit"><img src="assets/logos/hwpkit.png" width="36" height="36" alt="hwpkit logo" /></a></td>
 <td valign="top"><a href="https://github.com/psychofict/hwpkit"><b>hwpkit</b></a> · <sub>PYTHON · <a href="https://pypi.org/project/hwpkit/">PYPI</a></sub>
-<br/>Reads, fills and edits Korean HWP and HWPX documents in pure Python, with no Hancom install and no Windows. <code>pip install hwpkit</code></td>
+<br/>My Python library reads and edits Korean HWP and HWPX files. I fixed a container header that made a populated file appear empty and added regression tests for text layout after table edits. <a href="https://github.com/psychofict/hwpkit/blob/main/tests/test_layout.py">Layout tests</a> · <code>pip install hwpkit</code></td>
 </tr>
 <tr>
 <td width="62" valign="top"><a href="https://github.com/StaticB1/claude_ai_usage_widget"><img src="assets/logos/claude-usage-widget.png" width="36" height="36" alt="Claude Usage Widget logo" /></a></td>
@@ -418,28 +419,26 @@ I build with agentic coding daily. The figures come from my local Claude Code te
 ### <img src="assets/logos/ebenworks.png" width="32" height="32" alt="" align="top" /> Founder and engineer · [Ebenworks](https://ebenworks.co)
 <sub>2026 – NOW · SEOUL AND BULAWAYO</sub>
 
-- Founded the company and designed, engineered and shipped its products end to end: model choice and evaluation, backends, web, Android and iPhone apps, and the shared sign-in, billing and mail platform under them.
-- Built a tool-calling WhatsApp agent that keeps a shop’s sales, stock and books on a double-entry ledger, with deterministic checks before anything is saved. 1,000+ users (November 2026).
-- Built real-time voice calls with older parents in Korean and English, and trained an emergency classifier that reads every sentence and keeps working when every model provider is down.
-- Built one model API for every product, with failover across providers, privacy rules in code and a live-traffic comparison before a new model takes over.
-- Developed offline-first health software with on-device encryption, a shared FHIR R4 mapping and DHIS2 reporting, from community health workers to hospitals.
-- Developed document AI that lists every requirement in a tender with its page, drafts the response and traces each claim to the supplier’s own evidence.
+- Designed shared sign-in, billing and mail for web and mobile products. Wrote an integration kit for Next.js, Expo and FastAPI, with contract tests that catch breaking changes to the mail service.
+- Built a model gateway with provider failover. Compared new models on sampled live traffic, measuring errors, cost and latency before rollout.
+- Designed a double-entry ledger behind a bookkeeping agent. Added deterministic checks for doubtful totals and duplicate transactions before posting.
+- Trained a local emergency classifier for real-time calls in Korean and English. It checks transcripts independently of the language model.
+- Developed offline-first health software with encrypted local records, FHIR R4 data exchange and DHIS2 reporting.
 
 ### <img src="assets/logos/gractor.png" width="32" height="32" alt="" align="top" /> AI/ML Engineer · [Gractor](https://www.gractor.com/)
 <sub>SEP 2025 – NOW · SEOUL, KOREA</sub>
 
-- Built a nightly anomaly-detection service that ranks a utility’s whole smart-meter fleet by fault risk and sorts each case by type and urgency. The study behind it is a first-author paper accepted at IAAI-27.
-- Compared recurrent autoencoders, per-meter forecasters, a time-series foundation model and gradient boosting on one protocol, and set up monthly retraining that promotes a model only after a head-to-head win.
-- Built an operator dashboard with a read-only, bilingual AI assistant over live utility data, then generalised it into a framework for new domains that outside AI agents can use over MCP.
-- Built a real-time incident platform with a 3D digital twin (Three.js, PostGIS) for an international motorway field trial, with MQTT intake, alerts and DATEX II feeds.
-- Derived and validated an event rule for structural-tilt sensors by replaying every sensor’s full history.
+- Deployed a nightly service that ranks smart meters for inspection. Compared autoencoders, forecasters, a time-series foundation model and gradient boosting under one protocol.
+- Separated fault onset from persistent faults using controlled injection for my first-author study accepted at IAAI-27.
+- Turned a bilingual, read-only assistant for utility operators into a reusable framework that exposes tools to other agents through MCP.
+- Traced missing events and clock offsets during an international motorway trial. Built the 3D incident view with Three.js, PostGIS, MQTT and DATEX II feeds.
+- Monitored drift and automated monthly retraining. A candidate replaces the deployed model only after winning a head-to-head comparison.
 
 ### <img src="assets/logos/korea-university.png" width="32" height="32" alt="" align="top" /> Research Engineer · [Pattern Recognition &amp; Machine Learning Lab, Korea University](http://xai.korea.ac.kr/)
 <sub>AUG 2023 – AUG 2025 · SEOUL, KOREA</sub>
 
-- Led first-author MSc research on label-efficient semantic segmentation: CW-BASS (IEEE IJCNN 2025) and FARCLUSS (Neural Networks), which learn from a few labelled images without reinforcing their own wrong guesses.
-- Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).
-- Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.
+- Developed CW-BASS and FARCLUSS for semi-supervised semantic segmentation. Built PyTorch training pipelines with checkpointing and used DataParallel for multi-GPU training on CW-BASS.
+- Worked on detection and tracking in driving scenes, monocular depth estimation, image matching and object search.
 
 ## &#127891; Education and service
 

@@ -99,15 +99,14 @@ def write(name: str, svgs: dict) -> None:
 
 GLANCE = [  # the portfolio's six results, in its order (psychofict.github.io, "Impact and results")
     ("5", ["first-author papers,", "three peer-reviewed"]),
-    ("1,000+", ["Imali AI users", "(November 2026)"]),
+    ("120", ["TillBench tasks", "70 public, 50 private"]),
     ("Nightly", ["anomaly detection", "in production"]),
     ("16", ["open-source", "repositories"]),
-    ("50,000+", ["PyPI downloads", "since June 2026"]),
+    ("50,000+", ["PyPI downloads", "4 packages, Jun–Dec 2026"]),
     ("2", ["reviewer for CVPR", "and Neural Networks"]),
 ]
-GLANCE_TITLE = ("At a glance: 5 first-author papers, three peer-reviewed; 1,000+ Imali AI users "
-                "(November 2026); anomaly detection in production every night; 16 open-source "
-                "repositories; 50,000+ PyPI downloads since June 2026; peer reviewer for CVPR "
+GLANCE_TITLE = ("At a glance: 5 first-author papers, three peer-reviewed; 120 TillBench tasks (70 public and 50 private); anomaly detection in production every night; 16 open-source "
+                "repositories; 50,000+ PyPI downloads across four packages from June to December 2026; peer reviewer for CVPR "
                 "and Neural Networks")
 
 
